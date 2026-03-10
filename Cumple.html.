@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Feliz Cumpleaños</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+text-align:center;
+background:linear-gradient(135deg,#ff758c,#ff7eb3,#ffd86f);
+height:100vh;
+overflow:hidden;
+color:white;
+}
+
+h1{
+font-size:55px;
+margin-top:70px;
+animation:entrada 2s;
+}
+
+p{
+font-size:22px;
+}
+
+button{
+padding:15px 30px;
+font-size:20px;
+border:none;
+border-radius:12px;
+background:white;
+color:#ff4b7d;
+cursor:pointer;
+margin-top:20px;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.15);
+}
+
+@keyframes entrada{
+from{opacity:0;transform:translateY(-80px)}
+to{opacity:1}
+}
+
+/* globos */
+.balloon{
+position:absolute;
+bottom:-120px;
+width:50px;
+height:70px;
+border-radius:50%;
+animation:subir linear infinite;
+}
+
+@keyframes subir{
+from{transform:translateY(
